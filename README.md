@@ -7,11 +7,11 @@ This project uses the Seeed XIAO nRF52840 Sense 6-axis IMU and an Edge Impulse m
 - `arduino/imu_glove_ble/imu_glove_ble.ino` — IMU sampling, Edge Impulse inference, and BLE notifications.
 - `python/ble_gesture_actions.py` — BLE listener and optional macOS actions.
 - `python/requirements.txt` — Python dependencies.
-- `model/` — generated Edge Impulse inference library.
+- `model/ei-jaycoder7-project-1-1sec91pct.zip` — Edge Impulse inference library ZIP (91% model).
 
 ## Arduino
 
-Select **Seeed XIAO nRF52840 Sense** and upload the sketch. Install the board's LSM6DS3 library and copy the generated inference library from `model/` into your Arduino libraries folder. The device advertises as `AI-IMU-Glove` and uses characteristic UUID `19B10001-E8F2-537E-4F6C-D104768A1214`.
+Select **Seeed XIAO nRF52840 Sense** and upload the sketch. In Arduino IDE, choose **Sketch → Include Library → Add .ZIP Library**, select `model/ei-jaycoder7-project-1-1sec91pct.zip`, and then compile the sketch. The device advertises as `AI-IMU-Glove` and uses characteristic UUID `19B10001-E8F2-537E-4F6C-D104768A1214`.
 
 ## Python
 
